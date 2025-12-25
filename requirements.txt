@@ -1,4 +1,5 @@
 Flask>=2.3.0,<4.0.0
+gunicorn>=21.0.0,<23.0.0
 numpy>=1.26.0,<2.0.0
 # Pin scikit-learn to the version the model was saved with so pickled model loads correctly
 scikit-learn==1.2.2
